@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>for you ♡</title>
+<meta name="theme-color" content="#05030a">
+<meta name="description" content="a little something i wrote for you ♡">
+<meta property="og:title" content="for you ♡"><meta property="og:description" content="i couldn’t send you real flowers, so i wrote you some.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌸%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<button id="mu" aria-label="turn music on or off">♪ music off</button>
+<noscript><p style="position:fixed;top:40%;width:100%;text-align:center">please turn on JavaScript to open this ♡</p></noscript>
+
+<section id="s1" class="sc on">
+  <pre id="code"></pre>
+  <h1>i couldn’t send you real flowers,<br>so i wrote you some.</h1>
+  <button data-go="2">see them</button>
+  <small>turn your sound on ♡ the music starts when you tap</small>
+</section>
+
+<section id="s2" class="sc">
+  <div id="nav"><button id="prev" aria-label="previous bouquet">‹</button><div id="dots"><i class="on"></i><i></i><i></i></div><button id="next" aria-label="next bouquet">›</button></div>
+  <p id="q"></p>
+  <small>swipe or use the arrows · tap for another thought</small>
+  <button data-go="3">one more thing</button>
+</section>
+
+<section id="s3" class="sc">
+  <h1>this one’s locked.<br>only you can open it.</h1>
+  <form id="f"><input id="pw" type="text" placeholder="password" autocomplete="off" autocapitalize="off" aria-label="password"><button>unlock</button></form>
+  <p id="err" role="alert"></p>
+</section>
+
+<section id="s4" class="sc"><button id="open">open the letter</button></section>
+
+<div id="letter"><article class="paper" id="paper"></article></div>
+
+<script src="js/util.js"></script>
+<script src="js/config.js"></script>
+<script src="js/shapes.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/music.js"></script>
+<script src="js/app.js"></script>
+<script>setTimeout(function(){if(!window.__ok){var d=document.createElement('div');d.style.cssText='position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:#05030a;color:#ffd1e0;font:18px Georgia,serif;z-index:99';d.innerHTML='the page files did not load.<br><br>make sure the <b>css</b> and <b>js</b> folders are uploaded next to index.html,<br>or open <b>all-in-one.html</b> instead \u2661';document.body.appendChild(d)}},2500)</script>
+</body>
+</html>
