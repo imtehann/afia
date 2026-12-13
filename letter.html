@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0512">
+  <title>For my sweetest girl</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B9%3C/text%3E%3C/svg%3E">
+  <script>
+    // Send her back to the password page if she skipped it.
+    try {
+      if (sessionStorage.getItem("unlocked") !== "1") location.replace("password.html");
+    } catch (e) { /* storage blocked: let her through */ }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-petals="off">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <p class="caption" id="caption" aria-live="polite"></p>
+  <button class="skip" id="skip" type="button">skip</button>
+
+  <article class="letter" id="letter" aria-label="A letter">
+    <div class="paper">
+      <h1 class="salutation">to my sweetest girl,<br>my once-in-an-eternity kind of love.</h1>
+
+      <p class="line">I don't think the universe could ever explain how two people find their way into each other's lives and somehow become such an integral part of one another's existence. Out of all the people, all the places, all the possibilities this enormous universe had to offer, it gave me you. And if there is anything remotely divine about this life, I think it is the fact that I got to know you.</p>
+
+      <p class="line">Sometimes I wish I could borrow the language of the stars, the poetry of distant galaxies, or perhaps the words of someone who has spent centuries trying to describe something indescribable, just to tell you what you mean to me. Because ordinary words seem so terribly inadequate when it comes to you.</p>
+
+      <p class="line">You are not simply someone I love. You are someone whose existence has become a beautiful part of my understanding of life. Your little habits, your voice, your laughter, your silly moments, even the things you probably consider insignificant — they all occupy a place in my heart that nobody else could ever replicate.</p>
+
+      <p class="line">I wish you could see yourself through my eyes, even for a moment. Not because I think you need to change anything, but because perhaps then you'd understand why I find so much beauty in simply having you around.</p>
+
+      <p class="line">And darling, I don't want a love that exists only in beautifully written paragraphs or grand declarations. I want the ordinary days with you. The mundane conversations, the ridiculous arguments, the spontaneous laughter, the quiet moments, the growing pains, and all the little chapters that make a lifetime.</p>
+
+      <p class="line">I want to keep discovering new versions of you as we grow older. I want to know the person you become, celebrate the things you accomplish, listen to the dreams you haven't told anyone about, and remind you that you deserve every beautiful thing life has to offer.</p>
+
+      <p class="line">If I could make one wish, it wouldn't be for an extraordinary life. It would be for an ordinary life in which you're always somewhere in the picture.</p>
+
+      <p class="line">Perhaps somewhere, in some other universe, there is another version of me who never met you. I hope he finds something beautiful too. But I wouldn't trade this universe, this timeline, or this version of my life for anything.</p>
+
+      <p class="line">You are my favourite coincidence, my sweetest certainty, and a little piece of forever that I get to call mine.</p>
+
+      <p class="line final">I love you, beyond what these words could ever hold.</p>
+
+      <p class="sign">Always yours. ♡</p>
+
+      <button class="again" id="again" type="button">watch the flower again</button>
+    </div>
+  </article>
+
+  <script src="js/config.js"></script>
+  <script src="js/stars.js"></script>
+  <script src="js/flower-letter.js"></script>
+</body>
+</html>
